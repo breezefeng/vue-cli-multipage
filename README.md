@@ -19,3 +19,10 @@ npm run build
 > Please try turning 'Safe write' option ( Settings | Appearance & Behavior | System Settings | Use "safe write" (save changes to temporary file first)) off
 
 For detailed explanation on how things work, checkout the [guide](http://vuejs-templates.github.io/webpack/) and [docs for vue-loader](http://vuejs.github.io/vue-loader).
+
+---
+
+## Other Projects
+
+- [VidSlim (vidslim.dev)](https://vidslim.dev/) — Online video compressor for Discord (20 MB free / 50 MB Nitro Basic / up to 1.5 GB with H.265, free local byte-size check, no watermark).
+- [awesome-discord-video-compressors](https://github.com/mengyuxuan2012/awesome-discord-video-compressors) — Curated 2026 guide to Discord video upload limits, FFmpeg stream-copy commands, and video compressors.
